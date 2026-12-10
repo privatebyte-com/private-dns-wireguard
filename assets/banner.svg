@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" role="img" aria-label="Private Unbound DNS.">
+  <rect width="1280" height="560" rx="22" fill="#000000"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="558.5" rx="21.25" fill="none" stroke="#1c1c20" stroke-width="1.5"/>
+
+  <!-- Wordmark -->
+  <text x="72" y="72" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" letter-spacing="5.5">PRIVATEBYTE</text>
+
+  <!-- Large bold headline -->
+  <text x="72" y="198" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="86" font-weight="700" letter-spacing="-2.8">Private Unbound DNS.</text>
+
+  <!-- Subtitle (uniform grey) -->
+  <text x="72" y="256" fill="#8e8e93" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="25" font-weight="400">Recursive DNSSEC resolver bound strictly to WireGuard (zero open port 53).</text>
+
+  <!-- Clean dark terminal card -->
+  <rect x="72" y="312" width="1136" height="192" rx="20" fill="#0d0d10" stroke="#26262b" stroke-width="1.5"/>
+  <line x1="72" y1="376" x2="1208" y2="376" stroke="#1e1e23" stroke-width="1.2"/>
+
+  <!-- Window dots -->
+  <circle cx="108" cy="344" r="6.5" fill="#43434a"/>
+  <circle cx="131" cy="344" r="6.5" fill="#43434a"/>
+  <circle cx="154" cy="344" r="6.5" fill="#43434a"/>
+
+  <!-- Right terminal tag -->
+  <text x="1174" y="350" text-anchor="end" fill="#8e8e93" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="500">&lt;/&gt; verify-dns.sh</text>
+
+  <!-- Terminal command lines -->
+  <text x="104" y="428" xml:space="preserve" fill="#f5f5f7" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="23" font-weight="500">sudo ./install.sh &amp;&amp; ./verify-dns.sh</text>
+  <text x="104" y="468" xml:space="preserve" fill="#7c7c85" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="23" font-weight="400">  # wg0 only · DNSSEC enforced · runs on 512 MB VPS</text>
+</svg>

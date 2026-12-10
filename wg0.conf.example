@@ -1,0 +1,31 @@
+# ==============================================================================
+# Server configuration: /etc/wireguard/wg0.conf (chmod 600)
+# ==============================================================================
+[Interface]
+Address = 10.66.0.1/24
+ListenPort = 51820
+PrivateKey = <SERVER_PRIVATE_KEY>
+
+# Add one [Peer] block per laptop, phone, or router
+[Peer]
+PublicKey = <CLIENT_PUBLIC_KEY>
+PresharedKey = <OPTIONAL_256BIT_PSK_FOR_PQ_DEFENSE>
+AllowedIPs = 10.66.0.2/32
+
+
+# ==============================================================================
+# Client configuration: split-tunnel DNS-only mode (recommended)
+# Routes ONLY DNS queries (10.66.0.1/32) through your VPS.
+# All normal web traffic stays direct on your local ISP with zero extra latency.
+# ==============================================================================
+# [Interface]
+# PrivateKey = <CLIENT_PRIVATE_KEY>
+# Address = 10.66.0.2/32
+# DNS = 10.66.0.1
+#
+# [Peer]
+# PublicKey = <SERVER_PUBLIC_KEY>
+# PresharedKey = <OPTIONAL_256BIT_PSK_FOR_PQ_DEFENSE>
+# Endpoint = <YOUR_VPS_PUBLIC_IP>:51820
+# AllowedIPs = 10.66.0.1/32
+# PersistentKeepalive = 25
